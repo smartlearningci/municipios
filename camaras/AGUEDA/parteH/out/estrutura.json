@@ -1,0 +1,37 @@
+{
+  "municipality_name": "Município de Águeda",
+  "document_title": "Modelo de Estrutura Orgânica",
+  "document_date": "2 de janeiro de 2024",
+  "legal_references": [
+    "lei",
+    "decreto",
+    "artigo"
+  ],
+  "organizational_units": [
+    {
+      "name": "Departamento Administrativo e Financeiro",
+      "unit_type": "orgânicas nucleares",
+      "parent_name": "Município de Águeda"
+    },
+    {
+      "name": "Departamento de Coesão Territorial, Habitação e Desenvolvimento Local",
+      "unit_type": "orgânicas flexíveis",
+      "parent_name": "Município de Águeda"
+    },
+    {
+      "name": "Serviço Municipal de Proteção Civil",
+      "unit_type": "orgânicas flexíveis",
+      "parent_name": "Município de Águeda"
+    },
+    {
+      "name": "Gabinete de Apoio aos Órgãos Autárquicos e Freguesias",
+      "unit_type": "orgânicas flexíveis",
+      "parent_name": "Município de Águeda"
+    },
+    {
+      "name": "Gabinete de Auditoria, Qualidade e Desenvolvimento Organizacional",
+      "unit_type": "orgânicas flexíveis",
+      "parent_name": "Município de Águeda"
+    }
+  ]
+}

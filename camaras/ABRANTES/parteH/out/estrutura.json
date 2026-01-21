@@ -1,0 +1,81 @@
+{
+  "municipality_name": "Município de Abrantes",
+  "document_title": "Modelo da estrutura orgânica",
+  "document_date": "16 de novembro de 2022",
+  "legal_references": [
+    "Decreto -Lei",
+    "Câmara Municipal"
+  ],
+  "organizational_units": [
+    {
+      "name": "Divisão de Gestão das Pessoas",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão Administrativa",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão Financeira",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão do Conhecimento",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão do Desenvolvimento Social",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão da Cultura",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão do Desporto e Associativismo",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão do Urbanismo",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão de Obras Publicas",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão de Logística",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão do Ambiente",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão do Desenvolvimento Económico",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão de Comunicação",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    },
+    {
+      "name": "Divisão de Sistemas de Informação",
+      "unit_type": "division",
+      "parent_name": "Município de Abrantes"
+    }
+  ]
+}
