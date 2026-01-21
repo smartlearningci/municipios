@@ -1,0 +1,8 @@
+{
+  "root_data_dir": "/home/eduardo/Documentos/Alunos/SmartLearning/Projeto2026/municipios/camaras",
+  "inbox_dir": "/home/eduardo/Documentos/Alunos/SmartLearning/Projeto2026/municipios/inbox",
+  "export_dir": "/home/eduardo/Documentos/Alunos/SmartLearning/Projeto2026/municipios/export",
+  "ollama_url": "http://localhost:11434/api/generate",
+  "ollama_model": "LFM2-1.2B-Extract-Q4_K_M.gguf:latest",
+  "context_chars_limit": 120000
+}
