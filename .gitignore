@@ -1,7 +1,27 @@
-.venv/
+# Ambiente virtual
 venv/
+repo/venv/
+
+# Dados e PDFs
+camaras/
+raw_inputs/
+export/
+inbox/
+tretas/
+
+# Docker
+docker/
+docker-compose.yml
+
+# Scrap antigo
+scrap/
+
+# Sistema
 __pycache__/
-.scrapy/
+*.pyc
 *.log
-.vscode/
-.idea/
+.env
+
+# Ficheiros grandes
+*.zip
+municipios.zip
